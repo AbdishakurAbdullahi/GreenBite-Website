@@ -1,0 +1,290 @@
+/* 1300px */
+@media (max-width: 81.25em) {
+  .hero {
+    max-width: 125rem;
+  }
+}
+
+/* 1250px */
+@media (max-width: 78.125em) {
+  html {
+    font-size: 56.25%;
+  }
+  .hero {
+    max-width: 125rem;
+    gap: 4.8rem;
+  }
+
+  .secondary-heading {
+    font-size: 2.5rem;
+  }
+
+  .testimonial-container {
+    padding: 9.6rem 2.4rem;
+  }
+
+  .gallery {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .featured-in-logos {
+    height: 3rem;
+  }
+
+  .meals {
+    max-width: 90rem;
+    height: 100%;
+  }
+}
+
+/* 945px */
+@media (max-width: 60em) {
+  html {
+    font-size: 46%;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero-btn {
+    justify-content: center;
+  }
+
+  .images-and-text {
+    margin-top: 3.2rem;
+    align-items: center;
+    justify-content: center;
+  }
+  .hero-sec-img {
+    max-width: 60%;
+  }
+
+  .featured-in-logos {
+    height: 2.4rem;
+  }
+
+  .meal-content {
+    padding: 1.7rem 2.4rem 1rem 2.4rem;
+  }
+
+  .testimonials-sec {
+    grid-template-columns: 1fr;
+  }
+
+  .test-img {
+    max-width: 18%;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(6, 1fr);
+  }
+
+  .feature-heading {
+    font-size: 2rem;
+  }
+
+  .cta-heading {
+    font-size: 4rem;
+  }
+
+  .cta-form {
+    grid-template-columns: 1fr;
+  }
+
+  .btn-mobile-nav {
+    display: block;
+    z-index: 1000;
+  }
+
+  .main-nav {
+    background-color: #fff;
+    width: 100%;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 9rem;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    gap: 4.8rem;
+  }
+
+  .nav-open .main-nav {
+    opacity: 1;
+    pointer-events: auto;
+    visibility: visible;
+    transform: translateX(0);
+  }
+
+  .nav-lists {
+    display: block;
+    padding: 2.2rem;
+  }
+
+  .list-links {
+    font-size: 4rem;
+  }
+
+  .nav-btn {
+    padding: 2rem 4rem;
+    font-size: 2rem;
+  }
+
+  .nav-open .icon-mobile-nav[name="close-outline"] {
+    display: block;
+  }
+
+  .nav-open .icon-mobile-nav[name="menu-outline"] {
+    display: none;
+  }
+
+  .pricing-box {
+    width: 80rem;
+  }
+
+  .starter-box-starter,
+  .complete-box-complete {
+    padding: 3.2rem;
+  }
+
+  .meal-content {
+    padding: 1.2rem 2.4rem 2.4rem 2.4rem;
+  }
+
+  .fourth-heading {
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+  }
+
+  .meal-lists {
+    padding-bottom: 2.5rem;
+  }
+
+  .feature-heading {
+    font-size: 1.8rem;
+  }
+}
+
+/* 715px */
+@media (max-width: 45em) {
+  .third-heading {
+    font-size: 2rem;
+  }
+
+  .second-heading,
+  .cta-heading {
+    font-size: 3rem;
+  }
+
+  .featured-in-logos {
+    height: 2rem;
+  }
+
+  .meals-container {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .list-diet {
+    grid-column: 1/-1;
+    justify-self: center;
+  }
+
+  .plan-detail-bene {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 0.1rem;
+    column-gap: 4.8rem;
+  }
+
+  .pricing-box {
+    max-width: 75rem;
+  }
+  .starter-box-starter,
+  .complete-box-complete {
+    padding: 1.6rem;
+  }
+
+  .footer-container {
+    grid-template-columns: repeat(6, 1fr);
+    row-gap: 4.8rem;
+  }
+
+  .address-col {
+    grid-column: span 3;
+  }
+
+  .nav-col {
+    grid-row: 1;
+    grid-column: span 2;
+    margin-bottom: 3.2rem;
+  }
+
+  .logo {
+    display: flex;
+    flex-direction: column;
+    gap: 9.6rem;
+  }
+
+  .footer-text {
+    font-size: 1.2rem;
+    line-height: 1.6;
+  }
+}
+
+@media (max-width: 36em) {
+  html {
+    font-size: 43%;
+  }
+
+  .featured-in-logos {
+    height: 1.8rem;
+  }
+
+  .third-heading {
+    font-size: 2.2rem;
+  }
+  .grid--2-cols,
+  .grid--3-cols {
+    grid-template-columns: 1fr;
+  }
+
+  .how-img:nth-child(2) {
+    grid-row: 1;
+  }
+  .meals-container {
+    grid-template-columns: 1fr;
+  }
+  .testimonial {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.2rem;
+  }
+
+  .pricing-box {
+    max-width: 50rem;
+    margin: auto;
+  }
+  .starter-box-starter,
+  .complete-box-complete {
+    padding: 6.4rem;
+  }
+  .cta-container {
+    grid-template-columns: 1fr;
+  }
+
+  .cta-img {
+    height: 50rem;
+    grid-row: 1;
+  }
+
+  .plan-detail-bene {
+    grid-template-columns: 1fr;
+  }
+}

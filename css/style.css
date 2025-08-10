@@ -1,0 +1,619 @@
+/* ****************** 
+    Header  Section
+*********************/
+.header-sec {
+  background-color: #ffe3cd;
+  padding: 2rem 4.8rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-img {
+  height: 3rem;
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+}
+
+.nav-lists {
+  display: inline-block;
+}
+
+.list-links {
+  font-size: 1.8rem;
+  color: #45260a;
+  text-decoration: none;
+  padding: 2rem;
+  transition: all 0.3s;
+}
+
+.list-links:hover,
+.list-links:active {
+  color: #26af5f;
+}
+
+.nav-btn {
+  padding: 1.2rem 1.6rem;
+}
+
+/* Mobile */
+.btn-mobile-nav {
+  border: none;
+  background: none;
+  cursor: pointer;
+  display: none;
+}
+
+.icon-mobile-nav {
+  height: 4.8rem;
+  width: 4.8rem;
+  color: #333;
+}
+
+.icon-mobile-nav[name="close-outline"] {
+  display: none;
+}
+
+/* Sticky Navigation */
+.sticky .header-sec {
+  position: fixed;
+  top: 1.5rem;
+  bottom: 0;
+  width: 100%;
+  height: 8rem;
+  background-color: rgba(255, 255, 255, 0.97);
+  z-index: 999;
+  box-shadow: 0 1.2rem 3.2rem rgba(0, 0, 0, 0.03);
+  padding: 4.8rem;
+}
+
+.sticky .hero-section {
+  margin-top: 9.6rem;
+}
+
+/* ****************** 
+    Hero Section
+*********************/
+.hero-section {
+  background-color: #ffe3cd;
+  padding: 4.8rem 0 9.6rem 0;
+}
+
+.hero {
+  max-width: 130rem;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9.6rem;
+  align-items: center;
+  padding: 0 3.2rem;
+}
+
+.first-heading {
+  font-size: 5rem;
+  margin-bottom: 3.2rem;
+}
+
+.images-and-text {
+  display: flex;
+  margin-top: 9.6rem;
+  gap: 2rem;
+  align-items: center;
+}
+
+.img-hero-sec {
+  display: flex;
+}
+
+.img-hero {
+  height: 3.2rem;
+  border-radius: 5rem;
+  margin-left: -0.5rem;
+  border: 2.5px solid white;
+}
+
+.short-description {
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+span {
+  color: #26af5f;
+}
+
+.hero-sec-img {
+  max-width: 100%;
+}
+
+/* ****************** 
+    Featured in Section
+*********************/
+.featured-sec {
+  padding: 4.8rem 0 9.6rem 0;
+}
+
+.featured-in-title {
+  font-size: 1.4rem;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  font-weight: 600;
+  margin-bottom: 3.2rem;
+  color: #777;
+}
+
+.logos-container {
+  display: flex;
+  gap: 4.8rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.featured-in-logos {
+  height: 3.2rem;
+  filter: brightness(0);
+  opacity: 50%;
+}
+
+/* ****************** 
+    How it works Section
+*********************/
+.how-sec {
+  padding: 9.6rem 0;
+}
+
+.number-text {
+  font-size: 9.6rem;
+  font-weight: 700;
+  color: #ccc;
+  margin-bottom: 1.8rem;
+}
+
+.how-img {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.how-img img {
+  max-width: 35%;
+}
+
+.how-img::before,
+.how-img::after {
+  content: "";
+  display: block;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.how-img::before {
+  width: 60%;
+  background-color: #e4d6cdd3;
+  padding-bottom: 60%;
+  z-index: -2;
+}
+
+.how-img::after {
+  width: 50%;
+  background-color: #ffe3cd;
+  z-index: -1;
+  padding-bottom: 50%;
+}
+
+/* ****************** 
+    Meals Section
+*********************/
+.meals-sec {
+  padding: 9.6rem 0;
+}
+
+.meals-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 8.6rem 0;
+}
+
+.meals {
+  border-radius: 2.5%;
+  box-shadow: 0 2rem 3.2rem rgba(0, 0, 0, 0.075);
+  transition: all 0.4s;
+  overflow: hidden;
+}
+
+.meals:hover {
+  transform: translateY(-1.2rem);
+  box-shadow: 0 2rem 3.2rem rgba(0, 0, 0, 0.06);
+}
+
+.meals img {
+  max-width: 100%;
+}
+
+.meal-content {
+  padding: 3.2rem 4.8rem 3.2rem 4.8rem;
+}
+
+.tag {
+  font-size: 1.5rem;
+  font-weight: 600;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  color: #fff;
+}
+
+.meal-text1 {
+  background-color: #2ecc71;
+}
+
+.meal-text2 {
+  background-color: #060c18;
+}
+
+.meal-text3 {
+  background-color: orange;
+}
+
+.fourth-heading {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.meal-lists {
+  padding-bottom: 2rem;
+}
+
+.diets-heading {
+  font-size: 3.5rem;
+  padding-bottom: 2rem;
+}
+
+.list-diet {
+  padding-bottom: 3.5rem;
+}
+
+.recipes-list {
+  text-align: center;
+  list-style: none;
+  margin-top: -4rem;
+}
+
+.recipes {
+  color: #2ecc71;
+  display: inline-block;
+  transition: all 0.4s;
+}
+
+.recipes:hover {
+  text-decoration: none;
+}
+
+/* ****************** 
+    testimonial Section
+*********************/
+.testimonials-sec {
+  background-color: #ffe3cd;
+  display: grid;
+  grid-template-columns: 55fr 45fr;
+  align-items: center;
+}
+
+.testimonial-container {
+  padding: 9.6rem 3.2rem 4.8rem 9.6rem;
+}
+
+.testimonial {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  row-gap: 4.8rem;
+  column-gap: 8rem;
+}
+
+.test-img {
+  max-width: 25%;
+  border-radius: 100%;
+  margin-bottom: 0.7rem;
+}
+
+.author {
+  font-size: 1.8rem;
+  line-height: 1.6;
+  color: #333;
+  padding-bottom: 1.6rem;
+}
+
+.author-name {
+  font-size: 1.6rem;
+  color: #555;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1.6rem;
+  padding: 1.6rem;
+}
+
+.gallery-img {
+  display: block;
+  max-width: 100%;
+  transition: all 0.4s;
+}
+
+.gallery-lis {
+  overflow: hidden;
+}
+
+.gallery-img:hover {
+  transform: scale(1.1);
+}
+
+/* ****************** 
+    Pricing Section
+*********************/
+.pricing-sec {
+  padding: 9.6rem 0;
+}
+
+.pricing-box {
+  width: 90rem;
+  border-radius: 11px;
+}
+
+.starter-box-starter {
+  padding: 4.8rem;
+  border: 2px solid #fdf2e9;
+  border-radius: 1rem;
+}
+
+.complete-box-complete {
+  background-color: #ffe3cd;
+  padding: 4.8rem;
+  border-radius: 1rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.complete-box-complete::after {
+  content: "Best Selling";
+  background-color: #4ecc2e;
+  position: absolute;
+  top: 3.5rem;
+  right: -4.5rem;
+  padding: 0.5rem 3.5rem;
+  transform: rotate(45deg);
+  font-size: 1.6rem;
+  color: #fff;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.plan-header {
+  font-size: 1.8rem;
+  text-transform: uppercase;
+  text-align: center;
+  color: #26af5f;
+  font-weight: 700;
+  margin-bottom: 2.5rem;
+}
+
+.plan-price {
+  font-size: 5rem;
+  text-align: center;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 1.8rem;
+}
+
+.plan-us {
+  font-size: 3rem;
+  color: #333;
+  padding-right: 0.5rem;
+}
+
+.plan-text {
+  font-size: 1.7rem;
+  color: #555;
+  text-align: center;
+  margin-bottom: 4.5rem;
+}
+
+.pricing-list-items {
+  font-size: 1.8rem;
+  list-style: none;
+  padding: 0 3rem 3.2rem 3rem;
+  color: #555;
+}
+
+.pricing-btn {
+  padding-top: 3rem;
+  margin-left: 3rem;
+}
+
+.plan-detail-bene {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  column-gap: 6.8rem;
+  row-gap: 3.2rem;
+}
+
+.plan-heading {
+  font-size: 1.6rem;
+  text-align: center;
+  margin-top: 6.5rem;
+}
+
+.feature {
+  margin-top: 12rem;
+}
+
+.feature-heading {
+  font-size: 2.3rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 1.8rem;
+}
+
+.feature-text {
+  font-size: 1.6rem;
+  line-height: 1.6;
+}
+
+/* ****************** 
+    cta Section
+*********************/
+.cta-sec {
+  padding: 4.8rem 0 12.8rem;
+}
+
+.cta-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  background-color: #2ecc70d3;
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+.cta {
+  color: #45260a;
+  padding: 4.8rem 6.4rem 6.4rem 4.8rem;
+}
+
+.cta-heading {
+  font-size: 4.4rem;
+  color: #000;
+  font-weight: 700;
+  margin-bottom: 2.5rem;
+}
+
+.cta-text {
+  font-size: 1.7rem;
+  line-height: 1.6;
+  color: #333;
+  margin-bottom: 3.5rem;
+}
+
+.cta-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 4rem;
+  row-gap: 2.4rem;
+}
+
+.cta-form label {
+  display: block;
+  font-size: 1.6rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+  color: #222;
+}
+
+.cta-form input,
+.cta-form select {
+  width: 105%;
+  padding: 1.2rem;
+  font-size: 1.8rem;
+  font-family: inherit;
+  border: none;
+  outline: none;
+  background-color: #fdf2e9;
+  border-radius: 0.9rem;
+}
+
+.cta-btn {
+  width: 105%;
+  height: 4.8rem;
+  border-radius: 0.9rem;
+  align-self: end;
+  border: none;
+  background-color: #45260a;
+  color: #fff;
+  font-size: 1.8rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.cta-btn:hover {
+  background-color: #fff;
+  color: #333;
+}
+
+.cta-img {
+  background-image: linear-gradient(
+      to right bottom,
+      rgba(46, 204, 113, 0.5),
+      rgba(38, 175, 95, 0.2)
+    ),
+    url("../img/eating\ 1.jpg");
+  background-size: cover;
+}
+
+/* ****************** 
+    Footer Section
+*********************/
+.footer-sec {
+  padding: 9.6rem 0 4.8rem 0;
+  border-top: 1px solid #e7dfdf;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  row-gap: 9.6rem;
+  column-gap: 6.2rem;
+}
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  gap: 9.6rem;
+}
+
+.logo img {
+  height: 2.5rem;
+}
+
+.footer-text {
+  font-size: 1.2rem;
+  line-height: 1.2;
+}
+
+.footer-header {
+  font-size: 2rem;
+  margin-bottom: 3rem;
+}
+
+.address-text {
+  font-size: 1.5rem;
+  line-height: 1.5;
+  font-style: normal;
+  margin-bottom: 3rem;
+  color: #333;
+}
+
+.address-a,
+.footer-link {
+  display: block;
+  font-size: 1.6rem;
+  font-style: normal;
+  margin-bottom: 0.8rem;
+  text-decoration: none;
+  color: #555;
+}
+
+.footer-nav {
+  list-style: none;
+}
+
+.footer-link {
+  margin-bottom: 2rem;
+}
